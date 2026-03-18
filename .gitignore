@@ -1,0 +1,21 @@
+Програми та великі папки
+
+google-cloud-sdk/
+.terraform/
+terraform.exe
+
+Файли стану (State)
+
+*.tfstate
+.tfstate.
+.terraform.lock.hcl
+
+Секретні змінні та конфігурації
+
+*.tfvars
+*.tfvars.json
+
+Логи та тимчасові файли
+
+crash.log
+terraform.tfstate.lock.info
