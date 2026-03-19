@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Catalog - Варіант 17</title>
+    <style>
+        :root {
+            --primary: #4f46e5;
+            --bg: #f8fafc;
+            --text: #1e293b;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            background: white;
+            padding: 2rem;
+            border-radius: 1.5rem;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+            max-width: 500px;
+            width: 90%;
+            text-align: center;
+        }
+        h1 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            font-size: 1.875rem;
+        }
+        .badge {
+            background: #e0e7ff;
+            color: var(--primary);
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            font-weight: 600;
+        }
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+            margin: 1.5rem 0;
+            text-align: left;
+            background: #f1f5f9;
+            padding: 1rem;
+            border-radius: 0.75rem;
+        }
+        .info-item b { color: var(--primary); }
+        img {
+            max-width: 100%;
+            border-radius: 1rem;
+            margin-top: 1rem;
+            border: 4px solid #f1f5f9;
+        }
+        .footer {
+            margin-top: 1.5rem;
+            font-size: 0.75rem;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <span class="badge">Terraform Auto-Deploy</span>
+        <h1>🛒 Shop Catalog</h1>
+        <p>Варіант 17 — Лабораторна робота №3</p>
+
+        <div class="info-grid">
+            <div class="info-item">👤 <b>Студент:</b><br>Разумна Анжеліка</div>
+            <div class="info-item">🎓 <b>Група:</b><br>ОІ-2022</div>
+            <div class="info-item">🌐 <b>Порт:</b><br>8081</div>
+            <div class="info-item">📍 <b>Статус:</b><br>Online (200 OK)</div>
+        </div>
+
+        <img src="https://http.cat/200" alt="Success Cat">
+
+        <div class="footer">
+            Розгорнуто за допомогою Google Cloud Platform & Terraform
+        </div>
+    </div>
+</body>
+</html>
